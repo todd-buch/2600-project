@@ -1,4 +1,9 @@
 .DS_Store
 /data
 .venvdata/
+.venv/
+venv/
+.env
+.env.*
 submission.csv
+logistic_regression_model.md
